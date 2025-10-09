@@ -1,0 +1,19 @@
+{
+    "name": "svms/student-vote-management-system",
+    "description": "A comprehensive student vote management system with secure authentication and modern UI",
+    "type": "project",
+    "require": {
+        "php": ">=7.4",
+        "phpmailer/phpmailer": "^6.8"
+    },
+    "autoload": {
+        "psr-4": {
+            "SVMS\\": "src/"
+        }
+    },
+    "config": {
+        "optimize-autoloader": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
